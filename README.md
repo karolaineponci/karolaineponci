@@ -5,7 +5,7 @@ Estudante de Sistemas de Informação focada em construir uma base sólida em De
 ---
 
 ### ⚡ Sobre Mim
-- 🏫 Graduanda em **Sistemas de Informação** na UNEMAT (5º/8º período).
+- 🏫 Graduanda em **Sistemas de Informação** na UNEMAT (6º/8º período).
 - 🎯 Foco Atual: Compreender a arquitetura de sistemas através de desenvolvimento web e manipulação de dados.
 - 🛡️ Carreira: Especialização futura voltada para Cibersegurança / Pentest.
 
